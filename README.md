@@ -1,16 +1,24 @@
-## Hi there 👋
 
-<!--
-**VSwetha2305/VSwetha2305** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there 👋, I'm Swetha V
 
-Here are some ideas to get you started:
+🎓 5th Semester AIML Engineering Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Passionate about Artificial Intelligence, Machine Learning and Software Development.
+
+### 👩‍💻 About Me
+- 🌱 Currently learning Python, Java, DSA and Machine Learning.
+- 🤖 Interested in AI and real-world problem solving.
+- 🚀 Building projects and improving my technical skills.
+- 🎯 Aspiring AI/ML Engineer.
+
+### 🛠️ Technical Skills
+- Programming: Python, Java, C++
+- Core: Data Structures and Algorithms
+- Database: SQL
+- Domain: Machine Learning, Artificial Intelligence
+
+### 🔗 Connect With Me
+- LinkedIn: [My LinkedIn](https://www.linkedin.com/in/swetha-v-65b71736b/)
+
+---
+⭐ Thanks for visiting my profile!
